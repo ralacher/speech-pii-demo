@@ -1,0 +1,180 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Add styles for the audio PII detection app */
+.audio-upload-section {
+  margin-top: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.audio-error {
+  color: #d32f2f;
+  margin-top: 0.5rem;
+}
+
+.transcription-section {
+  margin-top: 1.5rem;
+}
+
+.transcription-box {
+  background: #eee;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  margin-top: 0.5rem;
+  color: #222;
+}
+
+.pii-table-section {
+  margin-top: 1.5rem;
+}
+
+.pii-table {
+  margin: 0.5rem auto;
+  border-collapse: collapse;
+}
+.pii-table th, .pii-table td {
+  border: 1px solid #ccc;
+  padding: 0.5rem 1rem;
+}
+.pii-table th {
+  background: #f5f5f5;
+  color: #222;
+}
+.pii-table .redact-toggle {
+  margin-left: 8px;
+}
+
+.recording-btn {
+  margin-left: 8px;
+  background: #f5f5f5;
+  color: #222;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  padding: 0.5em 1em;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.recording-btn.active {
+  background: #d32f2f;
+  color: #fff;
+  border-color: #b71c1c;
+}
+.recording-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.audio-playback-visible {
+  display: block;
+  margin-top: 8px;
+}
+.audio-playback-hidden {
+  display: none;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+#audio-upload {
+  display: none;
+}
+
+.selected-file-name {
+  margin-left: 1rem;
+  color: #555;
+  font-size: 0.95em;
+  font-style: italic;
+}
+
+.sentiment-section {
+  margin-top: 1.5rem;
+}
+
+.sentiment-opinions {
+  margin-top: 8px;
+  text-align: left;
+  display: inline-block;
+}
+
+.sentiment-label {
+  text-transform: capitalize;
+}
+
+.summary-section {
+  margin-top: 1.5rem;
+}
+
+.summary-box {
+  background: #eee;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  margin-top: 0.5rem;
+  color: #222;
+  font-style: italic;
+}
+
+.json-block {
+  background: #222;
+  color: #fff;
+  padding: 1em;
+  border-radius: 6px;
+  font-size: 0.95em;
+  overflow-x: auto;
+  margin: 1em 0;
+  text-align: left;
+}
+.api-section {
+  margin-top: 1em;
+  margin-bottom: 1em;
+}
